@@ -728,6 +728,183 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -3428,6 +3605,12 @@
 		(uuid "fa265d33-818c-43e6-bcdc-da82e8de9db6")
 	)
 	(junction
+		(at 114.3 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b4d10cb-d409-4660-9312-48eb52aac363")
+	)
+	(junction
 		(at 45.72 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3462,12 +3645,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26490b8e-24bf-475b-a3bc-85a05cd4768f")
-	)
-	(junction
-		(at 104.14 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27223759-906e-4e4a-83f5-d116c29edf9c")
 	)
 	(junction
 		(at 146.05 53.34)
@@ -3518,12 +3695,6 @@
 		(uuid "5a9670b2-beb7-466f-ac3b-67ba6c33b8f6")
 	)
 	(junction
-		(at 114.3 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f8e95f5-9b2f-48f0-88cb-91f0d7f87c8e")
-	)
-	(junction
 		(at 30.48 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3546,6 +3717,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6fb36fd6-d3e6-43d8-ba19-3afa1f3679c9")
+	)
+	(junction
+		(at 104.14 135.89)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71022c2e-461d-477a-8eb3-5f23735401d3")
 	)
 	(junction
 		(at 60.96 31.75)
@@ -3626,10 +3803,22 @@
 		(uuid "c1c796bb-1b2d-44f9-8999-7e5625363ed0")
 	)
 	(junction
+		(at 44.45 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c3c5c6e4-d601-4b7e-bb85-6856b6957411")
+	)
+	(junction
 		(at 30.48 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c3e746e3-18fc-40f0-beaa-27973b09e55c")
+	)
+	(junction
+		(at 50.8 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c699a48d-0311-45ac-bdc7-d824c980f4dd")
 	)
 	(junction
 		(at 147.32 133.35)
@@ -3937,6 +4126,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 133.35) (xy 114.3 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34fab94b-4d48-48a8-a8c2-b4770bc45b1a")
+	)
+	(wire
+		(pts
 			(xy 231.14 55.88) (xy 231.14 62.23)
 		)
 		(stroke
@@ -3954,6 +4153,16 @@
 			(type default)
 		)
 		(uuid "36f0972f-0860-4092-9d4b-b520ebfefcd3")
+	)
+	(wire
+		(pts
+			(xy 50.8 125.73) (xy 50.8 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39fe57d6-3be6-4be1-acea-3859e6d2be1e")
 	)
 	(wire
 		(pts
@@ -3994,6 +4203,16 @@
 			(type default)
 		)
 		(uuid "3daeaec9-c36a-479c-98a9-f8305b8f663c")
+	)
+	(wire
+		(pts
+			(xy 114.3 133.35) (xy 114.3 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dba19ac-3ac0-4739-a8ce-a3f70c2d8cb9")
 	)
 	(wire
 		(pts
@@ -4047,7 +4266,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 118.11) (xy 44.45 161.29)
+			(xy 44.45 118.11) (xy 44.45 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4267,6 +4486,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 133.35) (xy 104.14 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63acede4-25e0-46f9-bd56-381f04c05314")
+	)
+	(wire
+		(pts
 			(xy 60.96 54.61) (xy 60.96 60.96)
 		)
 		(stroke
@@ -4294,6 +4523,16 @@
 			(type default)
 		)
 		(uuid "65a27aad-d68b-4091-91c3-35e03ada61b6")
+	)
+	(wire
+		(pts
+			(xy 44.45 130.81) (xy 50.8 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65ff1823-7750-4a5a-a086-830b212bec32")
 	)
 	(wire
 		(pts
@@ -4407,6 +4646,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 133.35) (xy 107.95 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77283714-3e3b-4f9b-afff-fac9e5e2cf0d")
+	)
+	(wire
+		(pts
 			(xy 58.42 52.07) (xy 58.42 54.61)
 		)
 		(stroke
@@ -4434,16 +4683,6 @@
 			(type default)
 		)
 		(uuid "810dcecd-5abb-45b2-b43d-bb2522ee5128")
-	)
-	(wire
-		(pts
-			(xy 104.14 162.56) (xy 107.95 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "837e4314-06a0-4773-a8ce-25c8d5a3505a")
 	)
 	(wire
 		(pts
@@ -4767,16 +5006,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 162.56) (xy 114.3 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd600ea1-f934-4cd9-86f2-798cba206a95")
-	)
-	(wire
-		(pts
 			(xy 55.88 132.08) (xy 55.88 133.35)
 		)
 		(stroke
@@ -4817,7 +5046,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 115.57) (xy 74.93 115.57)
+			(xy 45.72 115.57) (xy 50.8 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4847,6 +5076,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 130.81) (xy 44.45 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2a6afaf-c65c-48d5-8203-9b74cc7ce772")
+	)
+	(wire
+		(pts
 			(xy 30.48 54.61) (xy 34.29 54.61)
 		)
 		(stroke
@@ -4864,6 +5103,16 @@
 			(type default)
 		)
 		(uuid "c4fbef27-886a-4544-8ecb-8324de984e81")
+	)
+	(wire
+		(pts
+			(xy 50.8 115.57) (xy 74.93 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6e4f516-344d-4dc1-9655-9e03e040ce53")
 	)
 	(wire
 		(pts
@@ -5044,6 +5293,16 @@
 			(type default)
 		)
 		(uuid "dd20cb30-aaa6-4d6d-8791-27b5536b254b")
+	)
+	(wire
+		(pts
+			(xy 50.8 115.57) (xy 50.8 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e16ca411-dd57-415e-9384-a0f224252c77")
 	)
 	(wire
 		(pts
@@ -7249,6 +7508,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 50.8 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66126ff3-c765-4aae-946e-8cb194f2953a")
+		(property "Reference" "C6"
+			(at 54.61 119.7609 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100u"
+			(at 54.61 122.3009 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H7.0mm_P2.00mm"
+			(at 51.7652 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 50.8 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa327b17-48f7-4594-9710-b8b57e8ac7d5")
+		)
+		(pin "2"
+			(uuid "3d54a305-337b-4546-8597-a48d5fd6ad21")
+		)
+		(instances
+			(project "inverter"
+				(path "/1e68eccf-d7c3-4a1b-a957-32efb9eb8fa1"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 189.23 54.61 0)
 		(unit 1)
@@ -7764,7 +8105,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92"
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
 			(at 198.12 64.135 0)
 			(hide yes)
 			(show_name no)
@@ -10457,7 +10798,8 @@
 	)
 	(symbol
 		(lib_id "custom:ScrewTerminal-01x02")
-		(at 110.49 167.64 270)
+		(at 110.49 128.27 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10465,21 +10807,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f99fd5e3-271c-4bf6-9327-e2e51c0455f7")
 		(property "Reference" "J2"
-			(at 113.03 167.6399 90)
+			(at 105.41 128.2699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "ScrewTerminal-01x02"
-			(at 113.03 168.9099 90)
+			(at 113.03 127.0001 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,7 +10832,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
-			(at 110.49 167.64 0)
+			(at 110.49 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10502,7 +10843,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 167.64 0)
+			(at 110.49 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10513,7 +10854,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 110.49 167.64 0)
+			(at 110.49 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
